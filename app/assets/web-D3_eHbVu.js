@@ -1,0 +1,1 @@
+import{WebPlugin as e}from"./dist-C6krK8z2.js";var t=class extends e{async requestReview(){throw this.unimplemented(`Not implemented on web.`)}};export{t as InAppReviewWeb};
