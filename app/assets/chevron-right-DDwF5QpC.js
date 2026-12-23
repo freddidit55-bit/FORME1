@@ -1,0 +1,1 @@
+import{Zo as e}from"./formeState-DA5bjVAm.js";var t=e(`chevron-right`,[[`path`,{d:`m9 18 6-6-6-6`,key:`mthhwq`}]]);export{t};

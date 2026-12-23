@@ -1,0 +1,1 @@
+import{r as e}from"./index-BPC3QEOu.js";import{t}from"./LegalPage-BFrlz0Tf.js";var n=e(),r=()=>(0,n.jsx)(t,{doc:`terms`});export{r as component};
