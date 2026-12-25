@@ -1,0 +1,1 @@
+import{r as e}from"./index-DYwihtG_.js";import{t}from"./LegalPage-DmEvyJPE.js";var n=e(),r=()=>(0,n.jsx)(t,{doc:`terms`});export{r as component};

@@ -1,1 +1,0 @@
-import{r as e}from"./index-BEpBYfQ6.js";import{t}from"./LegalPage-DFusteea.js";var n=e(),r=()=>(0,n.jsx)(t,{doc:`support`});export{r as component};
