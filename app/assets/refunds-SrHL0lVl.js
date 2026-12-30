@@ -1,1 +1,0 @@
-import{r as e}from"./index-GjRmFwke.js";import{t}from"./LegalPage-CLJUI8AQ.js";var n=e(),r=()=>(0,n.jsx)(t,{doc:`refunds`});export{r as component};
