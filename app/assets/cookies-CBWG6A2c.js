@@ -1,0 +1,1 @@
+import{r as e}from"./index-Qz6dGYOq.js";import{t}from"./LegalPage-a04H2wGS.js";var n=e(),r=()=>(0,n.jsx)(t,{doc:`cookies`});export{r as component};

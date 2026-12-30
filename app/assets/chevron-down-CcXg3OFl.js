@@ -1,1 +1,0 @@
-import{An as e}from"./formeState-BGhkT4jF.js";var t=e(`chevron-down`,[[`path`,{d:`m6 9 6 6 6-6`,key:`qrunsl`}]]);export{t};
