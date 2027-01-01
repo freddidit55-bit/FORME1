@@ -1,1 +1,0 @@
-import{r as e}from"./index-Dx2LSgDU.js";import{t}from"./LegalPage-4sXzoRkF.js";var n=e(),r=()=>(0,n.jsx)(t,{doc:`licences`});export{r as component};
